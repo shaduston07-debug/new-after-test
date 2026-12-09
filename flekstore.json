@@ -17,20 +17,20 @@
       "tintColor": "#7b5cff",
       "category": "utilities",
       "screenshotURLs": [],
-      "version": "1.0.229",
-      "versionDate": "2026-12-06",
+      "version": "1.0.233",
+      "versionDate": "2026-12-08",
       "downloadURL": "https://github.com/shaduston07-debug/test-01/releases/download/latest/InkwellStudio.ipa",
-      "size": 170268783,
+      "size": 170275128,
       "minOSVersion": "15.0",
       "versions": [
         {
-          "version": "1.0.229",
-          "buildVersion": "229",
-          "date": "2026-12-06",
+          "version": "1.0.233",
+          "buildVersion": "233",
+          "date": "2026-12-08",
           "downloadURL": "https://github.com/shaduston07-debug/test-01/releases/download/latest/InkwellStudio.ipa",
-          "size": 170268783,
+          "size": 170275128,
           "minOSVersion": "15.0",
-          "localizedDescription": "Build 229 from 3d446e5."
+          "localizedDescription": "Build 233 from 948968f."
         }
       ],
       "appPermissions": {}
